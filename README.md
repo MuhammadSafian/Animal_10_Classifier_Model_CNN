@@ -1,6 +1,10 @@
 # 10-Class Animal Classification Model (CNN)
 
-This repository contains a robust Convolutional Neural Network (CNN) built with **TensorFlow/Keras** designed to classify images of animals into 10 distinct categories.
+> A robust Convolutional Neural Network (CNN) built with TensorFlow/Keras designed to classify images of animals into 10 distinct categories.
+
+**[Watch the Project Demo on LinkedIn](https://www.linkedin.com/posts/muhammad-safian-46a82b360_animal-classification-model-using-cnn-i-activity-7366728278633635840-DZ1g?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFnSztIBAhMN76QyZl_7UWDbTtVFcdsVvTY)**
+
+---
 
 ## Project Overview
 
@@ -55,4 +59,4 @@ print(f"Predicted Class Index: {predicted_class_index}")
 ```
 
 ## Author
-[Muhammad Safian]
+Muhammad Safian
